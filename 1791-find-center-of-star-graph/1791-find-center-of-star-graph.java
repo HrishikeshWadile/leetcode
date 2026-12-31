@@ -1,7 +1,8 @@
 class Solution {
     public int findCenter(int[][] edges) {
-        int a = edges[0][0];
-        int b = edges[0][1];
-        return (a == edges[1][0] || a == edges[1][1]) ? a : b;
+        if (edges[0][0] == edges[1][0]) return edges[0][0];
+        else if (edges[0][0] == edges[1][1]) return edges[0][0];
+        else if (edges[0][1] == edges[1][0]) return edges[0][1];
+        else return edges[0][1];
     }
 }
